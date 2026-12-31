@@ -79,5 +79,5 @@ are in §8 of the design.
 
 - `R-CMD-check.yaml`, `coverage.yaml` and `cran-release.yaml` call the
   shared r-actions workflows.
-- `pkgdown.yaml` is the package’s own: it builds the site on pull
-  requests and deploys it to `gh-pages` otherwise.
+- `pkgdown.yaml` is the package’s own: it builds the site from main and
+  deploys it to `gh-pages`; no pull request runs it.
